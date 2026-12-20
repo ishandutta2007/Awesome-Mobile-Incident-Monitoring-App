@@ -56,75 +56,75 @@ Sorted by **Company Size (Revenue / Valuation)** descending:
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by **GitHub Stars** (descending):
+Sorted by **GitHub_Stars** (descending):
 
-- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Self-hosted, mobile-responsive monitoring tool supporting HTTP(S), TCP, Ping, DNS, Docker, and Push monitors with 90+ notification integrations and status pages.
 
-- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, per-second infrastructure and application monitoring agent with zero-configuration anomaly alerts and mobile-accessible cloud dashboards.
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Open-source observability and data visualization platform powering unified alerting, dashboards, and mobile companion workflows.
 
-- **[Sentry](https://github.com/getsentry/sentry)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
+- **[Sentry](https://github.com/getsentry/sentry)** [![GitHub_Stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
   Open-source error tracking and performance monitoring platform with real-time mobile/web crash alerts and issue triage.
 
-- **[ntfy](https://github.com/binwiederhier/ntfy)** [![GitHub stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
+- **[ntfy](https://github.com/binwiederhier/ntfy)** [![GitHub_Stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
   Simple HTTP-based pub-sub notification service with native open-source Android and iOS apps delivering instant, priority-override incident alerts via curl or webhooks.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   Open-source OpenTelemetry-native APM, logs, metrics, and alerting platform with incident notification routing.
 
-- **[Upptime](https://github.com/upptime/upptime)** [![GitHub stars](https://img.shields.io/github/stars/upptime/upptime?style=social&color=white)](https://github.com/upptime/upptime/stargazers)  
+- **[Upptime](https://github.com/upptime/upptime)** [![GitHub_Stars](https://img.shields.io/github/stars/upptime/upptime?style=social&color=white)](https://github.com/upptime/upptime/stargazers)  
   Serverless uptime monitoring and status pages powered entirely by GitHub Actions, Issues, and Pages.
 
-- **[Gotify](https://github.com/gotify/server)** [![GitHub stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
+- **[Gotify](https://github.com/gotify/server)** [![GitHub_Stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
   Self-hosted push notification server and open-source Android client for routing real-time Prometheus, Alertmanager, and server incident alerts to mobile devices.
 
-- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub_Stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
   Automated developer-oriented health dashboard and status page in Go with conditional alerting, incident notifications, and mobile-friendly UI.
 
-- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   Open-source AIOps and alert management platform deduplicating, correlating, and enriching alerts across Datadog, Prometheus, Sentry, and PagerDuty into unified incidents.
 
-- **[Checkmate](https://github.com/bluewave-labs/Checkmate)** [![GitHub stars](https://img.shields.io/github/stars/bluewave-labs/Checkmate?style=social&color=white)](https://github.com/bluewave-labs/Checkmate/stargazers)  
+- **[Checkmate](https://github.com/bluewave-labs/Checkmate)** [![GitHub_Stars](https://img.shields.io/github/stars/bluewave-labs/Checkmate?style=social&color=white)](https://github.com/bluewave-labs/Checkmate/stargazers)  
   Self-hosted open-source infrastructure, server hardware, uptime, and incident monitoring platform with real-time alerts and multi-language UI.
 
-- **[OpenStatus](https://github.com/openstatusHQ/openstatus)** [![GitHub stars](https://img.shields.io/github/stars/openstatusHQ/openstatus?style=social&color=white)](https://github.com/openstatusHQ/openstatus/stargazers)  
+- **[OpenStatus](https://github.com/openstatusHQ/openstatus)** [![GitHub_Stars](https://img.shields.io/github/stars/openstatusHQ/openstatus?style=social&color=white)](https://github.com/openstatusHQ/openstatus/stargazers)  
   AGPL-3.0 open-source synthetic uptime monitoring, incident response, and status page platform with global checks, Terraform support, and MCP AI tools.
 
-- **[Prometheus Alertmanager](https://github.com/prometheus/alertmanager)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers)  
+- **[Prometheus Alertmanager](https://github.com/prometheus/alertmanager)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers)  
   Industry-standard alert router for grouping, inhibiting, silencing, and routing critical alerts to mobile push gateways like ntfy and GoAlert.
 
-- **[OneUptime](https://github.com/OneUptime/oneuptime)** [![GitHub stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers)  
+- **[OneUptime](https://github.com/OneUptime/oneuptime)** [![GitHub_Stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers)  
   Complete open-source observability, uptime monitoring, on-call duty scheduling, incident management, and public status page platform.
 
-- **[Cabot](https://github.com/arachnys/cabot)** [![GitHub stars](https://img.shields.io/github/stars/arachnys/cabot?style=social&color=white)](https://github.com/arachnys/cabot/stargazers)  
+- **[Cabot](https://github.com/arachnys/cabot)** [![GitHub_Stars](https://img.shields.io/github/stars/arachnys/cabot?style=social&color=white)](https://github.com/arachnys/cabot/stargazers)  
   Self-hosted Python/Django infrastructure monitoring and phone/SMS/chat on-call alerting service.
 
-- **[Kener](https://github.com/rajnandan1/kener)** [![GitHub stars](https://img.shields.io/github/stars/rajnandan1/kener?style=social&color=white)](https://github.com/rajnandan1/kener/stargazers)  
+- **[Kener](https://github.com/rajnandan1/kener)** [![GitHub_Stars](https://img.shields.io/github/stars/rajnandan1/kener?style=social&color=white)](https://github.com/rajnandan1/kener/stargazers)  
   Modern SvelteKit and Node.js status pages with built-in uptime checks and incident timelines.
 
-- **[Grafana OnCall OSS](https://github.com/grafana-cold-storage/oncall)** [![GitHub stars](https://img.shields.io/github/stars/grafana/oncall?style=social&color=white)](https://github.com/grafana-cold-storage/oncall/stargazers)  
+- **[Grafana OnCall OSS](https://github.com/grafana-cold-storage/oncall)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/oncall?style=social&color=white)](https://github.com/grafana-cold-storage/oncall/stargazers)  
   Developer-friendly open-source incident response and on-call rotation platform with native Android and iOS mobile apps, phone/SMS/Slack alerts, and automated escalations.
 
-- **[GoAlert](https://github.com/target/goalert)** [![GitHub stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
+- **[GoAlert](https://github.com/target/goalert)** [![GitHub_Stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
   Open-source on-call scheduling, automated escalation, and multi-channel notification platform (voice, SMS, Slack, webhooks) with a mobile-first web UI.
 
-- **[Karma (Alertmanager Dashboard)](https://github.com/prymitive/karma)** [![GitHub stars](https://img.shields.io/github/stars/prymitive/karma?style=social&color=white)](https://github.com/prymitive/karma/stargazers)  
+- **[Karma (Alertmanager Dashboard)](https://github.com/prymitive/karma)** [![GitHub_Stars](https://img.shields.io/github/stars/prymitive/karma?style=social&color=white)](https://github.com/prymitive/karma/stargazers)  
   Mobile-friendly open-source alert dashboard and deduplication UI aggregating alerts across multiple Prometheus Alertmanager instances.
 
-- **[Statping-ng](https://github.com/statping-ng/statping-ng)** [![GitHub stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
+- **[Statping-ng](https://github.com/statping-ng/statping-ng)** [![GitHub_Stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
   Lightweight Go status page and uptime monitoring server paired with free iOS and Android mobile apps for instant downtime push alerts and QR pairing.
 
-- **[kwatch](https://github.com/abahmed/kwatch)** [![GitHub stars](https://img.shields.io/github/stars/abahmed/kwatch?style=social&color=white)](https://github.com/abahmed/kwatch/stargazers)  
+- **[kwatch](https://github.com/abahmed/kwatch)** [![GitHub_Stars](https://img.shields.io/github/stars/abahmed/kwatch?style=social&color=white)](https://github.com/abahmed/kwatch/stargazers)  
   Lightweight Go Kubernetes failure watcher monitoring clusters for `CrashLoopBackOff`, `OOMKilled`, and pod crashes with instant Slack/Discord/webhook incident alerts.
 
-- **[NudgeBee](https://github.com/nudgebee/nudgebee)** [![GitHub stars](https://img.shields.io/github/stars/nudgebee/nudgebee?style=social&color=white)](https://github.com/nudgebee/nudgebee/stargazers)  
+- **[NudgeBee](https://github.com/nudgebee/nudgebee)** [![GitHub_Stars](https://img.shields.io/github/stars/nudgebee/nudgebee?style=social&color=white)](https://github.com/nudgebee/nudgebee/stargazers)  
   Open-source agentic ops platform for SRE and DevOps teams automating incident investigation and approval-gated runbooks across Kubernetes and multi-cloud stacks.
 
-- **[ScreenApp Uptime Monitor (Web + Flutter Mobile)](https://github.com/screenappai/uptime-monitor)** [![GitHub stars](https://img.shields.io/github/stars/screenappai/uptime-monitor?style=social&color=white)](https://github.com/screenappai/uptime-monitor/stargazers)  
+- **[ScreenApp Uptime Monitor (Web + Flutter Mobile)](https://github.com/screenappai/uptime-monitor)** [![GitHub_Stars](https://img.shields.io/github/stars/screenappai/uptime-monitor?style=social&color=white)](https://github.com/screenappai/uptime-monitor/stargazers)  
   Open-source uptime monitoring and alerting suite featuring a Next.js dashboard, phone-call alerts, public status pages, and native iOS/Android Flutter apps.
 
 **Frameworks for building custom systems**: Combine **Prometheus + Alertmanager** or **Uptime Kuma / OpenStatus** with **GoAlert / OneUptime** (for on-call schedules) and **ntfy / Gotify** (for native iOS/Android critical push alerts) for a complete, zero-lock-in mobile incident response stack.
